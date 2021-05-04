@@ -1,0 +1,27 @@
+This guide will help you convert your Streamcore contraptions / code to WebAudio easily!
+
+## Playing a stream parented to a prop
+
+```golo
+# StreamCore
+E:streamStart(1, "<URL>")
+```
+
+```golo
+# WebAudio
+local Stream = webAudio("<URL>")
+Stream:parentTo(E)
+Stream:play()
+```
+
+## Modifying an existing stream (Setting Volume to 50%)
+
+```golo
+# StreamCore
+streamVolume(1, 0.5)
+```
+
+```golo
+# WebAudio
+Stream:setVolume(50)
+```
