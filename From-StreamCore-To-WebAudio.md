@@ -10,7 +10,7 @@ E:streamStart(1, "<URL>")
 ```golo
 # WebAudio
 local Stream = webAudio("<URL>")
-Stream:parentTo(E)
+Stream:setParent(E) # or use parentTo
 Stream:play()
 ```
 
