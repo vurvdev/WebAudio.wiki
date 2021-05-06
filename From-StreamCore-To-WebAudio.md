@@ -1,4 +1,4 @@
-This guide will help you convert your Streamcore contraptions / code to WebAudio easily!
+Because WebAudio is object oriented (We don't use indexes to run code) and much more advanced, this guide is here to help you convert your ``Streamcore`` contraptions to ``WebAudio``
 
 ## Playing a stream parented to a prop
 
