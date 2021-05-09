@@ -24,5 +24,9 @@ streamVolume(1, 0.5)
 ```golo
 # WebAudio
 Stream:setVolume(50)
-Stream:update() # If we are not calling :play() or :pause(), the data is not immediately updated. Call :update() to manually send this new volume information to the client.
+Stream:update()
+# If we are not calling :play() or :pause(), the data is not immediately updated.
+# We call :update() to manually send this new volume information to the client.
 ```
+
+For everything WebAudio can do but StreamCore can't, see the ``Features`` page
