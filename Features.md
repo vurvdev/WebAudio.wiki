@@ -1,0 +1,22 @@
+Here you will find everything WebAudio can do.
+
+### Getting the current state of a stream:
+```golo
+local Stream = webAudio("<URL>")
+print(Stream:getState() == _CHANNEL_PAUSED) # --> Will print 0 because streams start at (_CHANNEL_STOPPED aka 0)
+# When this stream hits the duration of the link, it will automatically put itself in the _CHANNEL_STOPPED state.
+```
+
+### Having streams be independent from props
+You can just set the position of the stream anywhere. No props or parenting is needed.
+```golo
+local Stream = webAudio("<URL>")
+Stream:setPos( randvec(-1000, 1000) )
+```
+
+### Getting the current playback position of the stream
+You can get the current playback position of the stream, using information provided by the client.
+```golo
+# Make sure to check if Stream:getLength() != -1 before doing this. If it is -1 we don't know the length yet.
+local ElapsedPercentage = Stream:getTime() / Stream:getLength()
+```
