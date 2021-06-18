@@ -20,3 +20,11 @@ You can get the current playback position of the stream, using information provi
 # Make sure to check if Stream:getLength() != -1 before doing this. If it is -1 we don't know the length yet.
 local ElapsedPercentage = Stream:getTime() / Stream:getLength()
 ```
+
+### Getting a stream's FFT values
+You can get the [DFT (discrete Fourier transform)](https://en.wikipedia.org/wiki/Discrete_Fourier_transform) of a stream using xwa:getFFT().  
+It is an array containing ``_WA_FFT_SAMPLES`` samples of values from 0-255.  
+It updates every ``_WA_FFT_DELAY`` milliseconds.
+```golo
+local FFTs = Stream:getFFT()
+```
