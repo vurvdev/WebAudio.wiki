@@ -28,3 +28,10 @@ It updates every ``_WA_FFT_DELAY`` milliseconds.
 ```golo
 local FFTs = Stream:getFFT()
 ```
+
+### Looping a stream
+You can loop a stream using webaudio.  
+Here's an example to enable it.
+```golo
+Stream:setLooping(1)
+```
