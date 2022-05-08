@@ -35,3 +35,19 @@ Here's an example to enable it.
 ```golo
 Stream:setLooping(1)
 ```
+
+### Flat Audio
+You can use 2d audio to hear it at the same volume directly to your player with ``set3DEnabled``.
+```golo
+# Play the stream in 2D mode.
+Stream:set3DEnabled(0)
+Stream:play()
+```
+
+### Ignoring players
+You can ignore specific players from being sent WebAudio streams / playing audio.
+Here's an example on how to make a stream only for yourself
+```golo
+Stream:setIgnored(players(), 1)
+Stream:setIgnored(owner(), 0)
+```
