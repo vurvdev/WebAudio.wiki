@@ -33,6 +33,7 @@ local FFTs = Stream:getFFT()
 You can loop a stream using webaudio.  
 Here's an example to enable it.
 ```golo
+local Stream = webAudio("<URL>")
 Stream:setLooping(1)
 ```
 
@@ -40,6 +41,7 @@ Stream:setLooping(1)
 You can use 2d audio to hear it at the same volume directly to your player with ``set3DEnabled``.
 ```golo
 # Play the stream in 2D mode.
+local Stream = webAudio("<URL>")
 Stream:set3DEnabled(0)
 Stream:play()
 ```
@@ -48,6 +50,7 @@ Stream:play()
 You can ignore specific players from being sent WebAudio streams / playing audio.
 Here's an example on how to make a stream only for yourself
 ```golo
+local Stream = webAudio("<URL>")
 Stream:setIgnored(players(), 1)
 Stream:setIgnored(owner(), 0)
 ```
