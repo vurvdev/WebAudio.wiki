@@ -86,7 +86,7 @@ function streamRadius(Index, Radius) {
 }
 
 function number streamLimit() { return 0.3 }
-function number streamMaxRadius() { return convarnum("wa_radius_max") }
+function number streamMaxRadius() { return convarnum("wa_radius_max") ?: 3000 }
 function number streamAdminOnly() { return webAudioAdminOnly() }
 
 function streamDisable3D(N) {}
