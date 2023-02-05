@@ -1,3 +1,5 @@
+**For server owners: You can enable backwards compatibility with `wa_sc_compat 1`.**
+
 Because WebAudio is object oriented (We don't use indexes to run code) and much more advanced, this guide is here to help you convert your ``Streamcore`` contraptions to ``WebAudio``
 
 ## Playing a stream parented to a prop
