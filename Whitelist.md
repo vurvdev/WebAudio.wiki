@@ -16,3 +16,12 @@ simple translate.google.com
 
 The `pattern` means it uses lua patterns.  
 This is necessary in some cases when websites have multiple valid urls.
+
+
+## Why isn't Discord whitelisted?
+
+1. There was an exploit to bypass the whitelist
+2. Need HTTP to patch this exploit
+3. Discord blocks gmod/steam http
+
+So either Discord needs to get their shit together, or Facepunch makes a valid patch so I don't need HTTP to check for this exploit. Both unlikely.
